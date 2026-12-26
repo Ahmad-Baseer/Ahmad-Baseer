@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Ahmad Baseer 👋</h1>
-<h3 align="center">Application Consultant · Core Banking · Automation Tinkerer</h3>
+<h3 align="center">Oracle FLEXCUBE Consultant · Core Banking · Automation Tinkerer</h3>
 
 <p align="center">
   <a href="https://github.com/Ahmad-Baseer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=700&lines=Building+core+banking+modules+on+FLEXCUBE+%26+OBB;Automating+the+repetitive+stuff+with+Python+%26+AI;Turning+BRDs+into+production-ready+systems;Computer+Engineer+%7C+AI+Diploma+%7C+PIAIC+Graduate" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=700&lines=Oracle+FLEXCUBE+UBS+14.x+%7C+OBX+%7C+OBMA;Building+core+banking+modules+on+FLEXCUBE+%26+OBB;Automating+the+repetitive+stuff+with+Python+%26+AI;Turning+BRDs+into+production-ready+systems;Computer+Engineer+%7C+AI+Diploma+%7C+PIAIC+Graduate" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,44 +16,64 @@
 
 ## 🧭 About Me
 
-I'm a **Techno-Functional Consultant** working at the intersection of core banking systems and software engineering. My day job is building, customizing, and integrating modules on **Oracle FLEXCUBE** and **OBB** for banks running both **conventional and Islamic** operations. My side mission is automating the parts of the job that shouldn't have to be done by hand.
+I'm an **Oracle FLEXCUBE consultant** at Techlogix in Karachi. I build, customize and integrate modules on **FLEXCUBE UBS 14.x** and **Oracle Banking microservices** for banks running both **conventional and Islamic** operations. My side mission is automating the parts of the job that shouldn't have to be done by hand.
 
-This page is a tour of *what I do* and *how I work* — not a list of every project I've ever shipped. For that, my CV does the heavy lifting.
+<p align="center">
+  <a href="https://ahmad-baseer.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B6045?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Ahmad-Baseer/Ahmad-Baseer/blob/main/Ahmad%20Baseer.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-B5371F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/ahmad-baseer/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
 ## 🛠️ What I Build
+
+Banking work is delivered for clients, so there is no public code and no client names here. The [portfolio](https://ahmad-baseer.github.io/) explains each item in more detail.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🏦 Core Banking Modules
-End-to-end module delivery on FLEXCUBE and OBB — from BRD analysis through design, development, UAT, and go-live. Comfortable across **PL/SQL**, **Java**, **JavaScript**, and **OJET**. Areas I've delivered in include KYC/eKYC, biometric authentication, clearing, charges, compliance controls, and statutory reporting.
+A complete **eKYC module** with risk scoring, multi-stage approval and PEP screening. A **debit authority** module with consent, amount block and recovery. Data capture screens with **600+ fields behind 107 automated reports**. Built with **PL/SQL**, **JavaScript** and RAD screens.
 
 </td>
 <td width="50%" valign="top">
 
-### 🔌 Web Services & Integrations
-**REST** services in OBX integrated into OBB for real-time validation. **SOAP** services for CIF and account flows updated via Silent ODT. Generic Interface (GI) configurations for bulk ingestion. Socket programming for inter-application communication where it's needed.
+### 🔌 Integrations & Microservices
+**Biometric verification** on teller screens, linking SecuGen devices to the NADRA service. **OBX** services for real-time validation in Oracle Banking Branch. Custom fields in **OBTFPM** trade finance through Routing Hub, without changing base services.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Process Automation
-When a workflow takes longer than it should, I reach for **Python**, **Playwright**, or **AI tooling** to bring it down. Built a Playwright suite for post-patchset regression, a Claude Code skill that drops RAD generation from 2 days to 10 minutes, and a SAM screen that replaced manual generation of 107 statutory reports.
+### 🤖 Automation & AI Tooling
+**Claude Code skills** for OBX development and for FLEXCUBE code audit, release documents and paramsheets. A **Playwright** suite that runs maker and checker flows in parallel. **WebLogic Helper**, a Python build and deploy tool built with AI assistance.
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 Deployments & Go-Lives
-Deployment verification, invalid-check resolution, go-live configuration, and post-live support. Including the team's **first international bank deployment** — handled cutover-day work end to end.
+### 🚀 Go-Lives & Root Causes
+Deployment verification for the team's **first international bank go-live**. Traced an Oracle Banking Branch 14.8 validation failure to a JDK 17 defect, which **Oracle then fixed** for both 14.7 and 14.8.
 
 </td>
 </tr>
 </table>
+
+---
+
+## 📱 Personal Apps
+
+> **Built with AI assistance.** I set the requirements and made the product decisions, and used Claude Code for much of the coding.
+
+| App | What it does | Built with |
+|---|---|---|
+| **Vibelist** | Offline music player for Android and Windows with playlist sharing by link | Flutter, Cloudflare Workers |
+| **Viral Clip Studio** | Turns long videos into scored, captioned vertical clips | Python, Whisper, FFmpeg |
+| **FolderLink** | Opens a phone folder in Windows File Explorer over Wi-Fi (early version) | Flutter, Dart |
+| **LongShot** | Stitches scrolling Android screens into one long screenshot | Kotlin |
+| **Android Debloater** | Removes preinstalled Android apps over USB, with restore | Python, ADB |
 
 ---
 
@@ -64,13 +84,14 @@ Deployment verification, invalid-check resolution, go-live configuration, and po
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
 ### Core Banking & Enterprise
 ![Oracle FLEXCUBE](https://img.shields.io/badge/Oracle_FLEXCUBE-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![OBB](https://img.shields.io/badge/Oracle_Banking_Branch-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![OBX](https://img.shields.io/badge/OBX_%2F_OBMA-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![OBTFPM](https://img.shields.io/badge/OBTFPM_%2F_OBRH-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![WebLogic](https://img.shields.io/badge/WebLogic-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Oracle JET](https://img.shields.io/badge/Oracle_JET-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
@@ -101,40 +122,15 @@ Deployment verification, invalid-check resolution, go-live configuration, and po
 
 ---
 
-## 🎯 Capabilities At a Glance
-
-| Capability | What it Looks Like in Practice |
-|---|---|
-| 🧩 **Techno-Functional Delivery** | Owning a module from BRD to go-live, switching between business and technical hats |
-| 🏦 **Banking Domain Knowledge** | KYC, compliance, clearing, charges, biometric auth, and Islamic banking constructs |
-| 🔧 **Core Banking Customizations** | Tailoring FLEXCUBE/OBB modules, screens, and workflows to specific business requirements |
-| 🌐 **Web Services Engineering** | Designing, developing, and integrating REST and SOAP services across banking layers |
-| ⚡ **Process & Test Automation** | Spotting manual workflows and replacing them with Python, Playwright, or AI-driven tools |
-| 🚀 **Deployment & Go-Live** | Production cutovers, verification, configuration, and post-live support |
-| 🤝 **Cross-Functional Collaboration** | Translating requirements between business teams and developers without losing detail |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Baseer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Baseer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmad-Baseer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ahmad-Baseer&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
 </p>
 
 ---
 
 ## 🎓 Background
 
-- 🎓 **B.S. in Computer Engineering** — Sir Syed University of Engineering & Technology · CGPA 3.53
+- 🎓 **B.S. in Computer Engineering** — Sir Syed University of Engineering & Technology · CGPA 3.41
 - 🤖 **Diploma in Artificial Intelligence** — Presidential Initiative for AI & Computing (PIAIC) · 88%
 - 📜 **Certifications** — Master Spring 6, Spring Boot 3, REST, JPA, Hibernate (Udemy) · Complete PL/SQL Bootcamp (Udemy)
 - 🏆 **Achiever of The Month** — Techlogix Private Limited · August 2025
@@ -150,8 +146,8 @@ Deployment verification, invalid-check resolution, go-live configuration, and po
   <a href="mailto:ahmedbaseer871@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Ahmad-Baseer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://ahmad-baseer.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-0B6045?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
